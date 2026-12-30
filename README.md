@@ -157,6 +157,22 @@ An AI-powered learning application that allows students to upload educational PD
 
 **Tech Stack:** `Python` `Streamlit` `OpenAI` `ChromaDB` `RAG` `Sentence Transformers` `PyPDF`
 
+**🚀 Published AI-Agent Skill on Agensi**
+
+I also developed and published the Edupulse PDF Study Assistant as an AI-agent skill on Agensi.
+
+**Key Capabilities:**
+- 📄 Answers questions using uploaded PDF documents.
+- 📝 Generates multiple-choice quizzes with explanations.
+- 🃏 Creates revision flashcards.
+- 📖 Provides page references whenever available.
+- 🔗 Integrated and tested through Agensi MCP with Claude.
+
+**Marketplace:** [Edupulse PDF Study Assistant – Agensi](https://www.agensi.io/skills/edupulse-pdf-study-assistant)
+
+**Availability:** Free
+
+
 [![GitHub Repository](https://img.shields.io/badge/GitHub%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahesh001-sys/edupulse-ai)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://edupulse-ai-mahesh.streamlit.app)
 
